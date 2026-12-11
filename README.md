@@ -42,8 +42,17 @@ DulceOP descarga el instalador x64, verifica su tamaño y la huella SHA-256 publ
 - La copia previa se guarda en `%LOCALAPPDATA%\DulceOP\Updates\config-anterior.json`, cuando existe un archivo de configuración.
 - Los informes y las sesiones se guardan en tu perfil. La consulta de actualizaciones conecta con GitHub sin pedir una cuenta.
 
-## Estado del proyecto
+## Prueba piloto en Windows
 
-DulceOP está en alfa. Las notas de cada publicación indican qué cambió y qué se verificó. Para reportar un problema, anota la versión de DulceOP, la edición de Windows y los pasos para reproducirlo.
+DulceOP está en alfa. La alfa 23 ya se probó en el equipo de desarrollo. Buscamos confirmar el mismo recorrido en portátiles y equipos de escritorio con distintas configuraciones de Windows.
+
+1. Instala DulceOP y ábrelo desde Inicio. Anota la versión que aparece en **Acerca de**.
+2. Abre **Resumen → Analizar PC**. Comprueba que aparezcan las lecturas que tu equipo ofrece.
+3. Abre una aplicación de prueba, por ejemplo Bloc de notas con un documento nuevo. Desde **Procesos**, localízala y solicita su cierre normal. Si aparece un aviso de RAM, prueba **Revisar uso de RAM → Cerrar y medir RAM** con esa misma aplicación de prueba.
+4. Cambia una preferencia de DulceOP, cierra la app y vuelve a abrirla. Comprueba si el cambio se conserva. En **Actualizaciones → Buscar actualización**, anota el mensaje que aparece.
+
+El instalador de la alfa 23 todavía carece de firma de editor. Si Windows bloquea la instalación, anota el mensaje exacto de Windows para el informe.
+
+Usa el formulario de GitHub para anotar la versión de DulceOP, la versión de Windows y los pasos exactos. Los informes son públicos. Comparte solo el mensaje relevante y oculta nombres de usuario, rutas personales, claves y otros datos privados en las capturas. [Reportar un problema o resultado de prueba](https://github.com/SebasGonzalez/DulceOP-Descargas/issues/new?template=prueba-windows.yml)
 
 [Ver historial de versiones](https://github.com/SebasGonzalez/DulceOP-Descargas/releases)

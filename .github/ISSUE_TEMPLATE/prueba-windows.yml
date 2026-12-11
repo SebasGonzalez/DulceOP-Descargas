@@ -1,0 +1,39 @@
+name: Prueba de DulceOP en Windows
+description: Comparte el resultado de una prueba o los pasos para reproducir un problema.
+body:
+  - type: markdown
+    attributes:
+      value: El informe es público. Oculta nombres de usuario, rutas personales y claves antes de añadir capturas.
+  - type: input
+    id: dulceop
+    attributes:
+      label: Versión de DulceOP
+      placeholder: 1.0.0-alpha.23
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Versión de Windows
+      description: Usa winver para ver la edición, versión y compilación.
+      placeholder: Windows 11 24H2, compilación 26100
+    validations:
+      required: true
+  - type: dropdown
+    id: package
+    attributes:
+      label: Cómo abriste DulceOP
+      options:
+        - Instalación nueva desde el instalador
+        - Actualización desde una versión anterior
+        - ZIP extraído en una carpeta
+        - El instalador no abrió
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Qué probaste y qué ocurrió
+      description: Incluye los pasos, el resultado esperado y el mensaje exacto si hubo un fallo.
+    validations:
+      required: true
