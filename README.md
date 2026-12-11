@@ -4,14 +4,14 @@ DulceOP te ayuda a entender qué está consumiendo recursos en tu PC y a decidir
 
 ## Descargar e instalar
 
-[Abre Releases para descargar DulceOP alfa 21](https://github.com/SebasGonzalez/DulceOP-Descargas/releases/tag/v1.0.0-alpha.21).
+[Abre Releases para descargar DulceOP alfa 22](https://github.com/SebasGonzalez/DulceOP-Descargas/releases/tag/v1.0.0-alpha.22).
 
-- **Instalador para Windows x64.** Descarga `DulceOP-1.0.0-alpha.21-Instalador-win-x64.exe` y sigue el asistente. Instala DulceOP en Archivos de programa y crea un acceso en Inicio. Windows pide permisos de administrador. Si falta .NET Desktop Runtime 8 x64, el asistente lo descarga desde Microsoft.
+- **Instalador para Windows x64.** Descarga `DulceOP-1.0.0-alpha.22-Instalador-win-x64.exe` y sigue el asistente. Instala DulceOP en Archivos de programa y crea un acceso en Inicio. Windows pide permisos de administrador. Si falta .NET Desktop Runtime 8 x64, el asistente lo descarga desde Microsoft.
 - **ZIP para Windows x64.** Extrae todo el archivo a una carpeta y abre `DulceOP.App.exe`. Requiere .NET Desktop Runtime 8 x64. Para actualizar la edición ZIP, extrae la versión nueva en otra carpeta.
 - **Archivos `.sha256`.** Contienen la huella SHA-256 del instalador y del ZIP. Puedes comparar el valor de PowerShell con el del archivo correspondiente.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\DulceOP-1.0.0-alpha.21-Instalador-win-x64.exe
+Get-FileHash -Algorithm SHA256 .\DulceOP-1.0.0-alpha.22-Instalador-win-x64.exe
 ```
 
 La alfa se distribuye para Windows 10 y 11 de 64 bits. La disponibilidad de sensores depende del equipo, sus controladores y los permisos de Windows.
@@ -34,7 +34,7 @@ La medición de RAM muestra el cambio neto del equipo e incluye la actividad de 
 
 ## Actualizar sin perder preferencias
 
-Desde la alfa 21, DulceOP consulta este repositorio al iniciar y cada seis horas mientras se ejecuta. También puedes pulsar **Actualizaciones → Buscar actualización**. Si hay un instalador más reciente para tu canal, el aviso abre la pantalla donde puedes elegir **Instalar actualización**.
+Desde la alfa 22, DulceOP consulta este repositorio al iniciar y cada seis horas mientras se ejecuta. También puedes pulsar **Actualizaciones → Buscar actualización**. Si hay un instalador más reciente para tu canal, el aviso abre la pantalla donde puedes elegir **Instalar actualización**.
 
 DulceOP descarga el instalador x64, verifica su tamaño y la huella SHA-256 publicada, guarda una copia de las preferencias y abre el asistente con tu autorización. El asistente instala los archivos de la nueva versión en Archivos de programa.
 
