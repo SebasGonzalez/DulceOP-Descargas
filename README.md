@@ -47,6 +47,8 @@ DulceOP descarga el instalador x64, verifica su tamaño y la huella SHA-256 publ
 
 DulceOP está en alfa. Buscamos confirmar instalación, diagnóstico y optimización en portátiles y equipos de escritorio con distintas configuraciones de Windows.
 
+También buscamos personas que abran DulceOP por primera vez. Probá encontrar **Analizar PC** sin ayuda y contanos qué botón esperabas encontrar, dónde dudaste o qué mensaje te resultó confuso. La guía de primer inicio está en desarrollo para una próxima versión. El instalador actual corresponde a la alfa 29.
+
 1. Instala DulceOP y ábrelo desde Inicio. Anota la versión que aparece en **Acerca de**.
 2. Abre **Resumen → Analizar PC**. Comprueba que aparezcan las lecturas que tu equipo ofrece.
 3. Abre una aplicación de prueba, por ejemplo Bloc de notas con un documento nuevo. Desde **Procesos**, localízala y solicita su cierre normal. Si aparece un aviso de RAM, prueba **Revisar uso de RAM → Cerrar y medir RAM** con esa misma aplicación de prueba.
