@@ -43,6 +43,18 @@ DulceOP descarga el instalador x64, verifica su tamaño y la huella SHA-256 publ
 - El último resultado de limpieza se guarda en `%LOCALAPPDATA%\DulceOP\ultima-optimizacion.json`.
 - Los informes y las sesiones se guardan en tu perfil. La consulta de actualizaciones conecta con GitHub sin pedir una cuenta.
 
+## Vista previa de la guía de primer inicio
+
+Estas capturas muestran la guía en desarrollo. El instalador público alfa 29 corresponde a una versión anterior de la bienvenida.
+
+| Bienvenida | Primer análisis |
+| --- | --- |
+| ![Paso 1. Bienvenida de DulceOP y acceso a Resumen](docs/capturas/01-bienvenida.png) | ![Paso 2. Dónde iniciar el primer análisis](docs/capturas/02-primer-analisis.png) |
+
+| Optimización segura | Volver a ver la guía |
+| --- | --- |
+| ![Paso 3. Cómo revisar la optimización y analizar el equipo](docs/capturas/03-optimizacion-segura.png) | ![Botón Volver a ver la guía en Configuración](docs/capturas/04-reabrir-guia.png) |
+
 ## Prueba piloto en Windows
 
 DulceOP está en alfa. Buscamos confirmar instalación, diagnóstico y optimización en portátiles y equipos de escritorio con distintas configuraciones de Windows.
