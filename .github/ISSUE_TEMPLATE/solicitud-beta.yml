@@ -1,0 +1,20 @@
+name: Solicitar acceso al programa beta
+description: Pide una invitación para probar DulceOP en Windows.
+title: "[Beta] Solicitud de acceso"
+body:
+  - type: markdown
+    attributes:
+      value: "El alta aún no está abierta en DulceOP. Este issue es público: no escribas tu correo, códigos, claves ni datos personales. Para compartir datos de contacto, escribe a sebasgnz@gmail.com."
+  - type: textarea
+    id: equipo
+    attributes:
+      label: Equipo y uso habitual
+      description: "Opcional: versión de Windows, RAM y uso. No incluyas números de serie ni rutas personales."
+    validations:
+      required: false
+  - type: textarea
+    id: interes
+    attributes:
+      label: ¿Qué te interesa probar?
+    validations:
+      required: true

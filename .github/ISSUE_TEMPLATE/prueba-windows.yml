@@ -1,39 +1,47 @@
 name: Prueba de DulceOP en Windows
 description: Comparte el resultado de una prueba o los pasos para reproducir un problema.
+title: "[Prueba] "
 body:
   - type: markdown
     attributes:
-      value: El informe es público. Oculta nombres de usuario, rutas personales y claves antes de añadir capturas.
+      value: "Este informe es público. Oculta nombres de usuario, rutas personales y claves. No publiques tu correo ni códigos de invitación."
   - type: input
     id: dulceop
     attributes:
       label: Versión de DulceOP
-      placeholder: 1.0.0-alpha.23
+      placeholder: 1.0.0-alpha.33
     validations:
       required: true
   - type: input
     id: windows
     attributes:
       label: Versión de Windows
-      description: Usa winver para ver la edición, versión y compilación.
-      placeholder: Windows 11 24H2, compilación 26100
+      description: Ejecuta winver para consultar la edición, la versión y la compilación.
+      placeholder: Windows 11, versión 25H2
     validations:
       required: true
   - type: dropdown
     id: package
     attributes:
-      label: Cómo abriste DulceOP
+      label: ¿Cómo abriste DulceOP?
       options:
-        - Instalación nueva desde el instalador
+        - Instalación nueva con el asistente
         - Actualización desde una versión anterior
-        - ZIP extraído en una carpeta
-        - El instalador no abrió
+        - El instalador no abrió o Windows lo bloqueó
+        - Otra forma
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Qué probaste y qué ocurrió
-      description: Incluye los pasos, el resultado esperado y el mensaje exacto si hubo un fallo.
+      label: ¿Qué probaste y qué ocurrió?
+      description: Incluye los pasos, lo que esperabas y lo que ocurrió. Si hubo un fallo, indica el mensaje exacto.
     validations:
       required: true
+  - type: textarea
+    id: medicion
+    attributes:
+      label: Mediciones de Optimizar equipo (opcional)
+      description: Anota qué acción informó DulceOP y la RAM disponible antes, después y al minuto si apareció. Indica si había un juego o una transmisión en curso.
+    validations:
+      required: false
