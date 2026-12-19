@@ -1,38 +1,39 @@
 # DulceOP para Windows
 
-DulceOP es una aplicación de diagnóstico y optimización para PC con Windows. Muestra lecturas de CPU, RAM y GPU cuando el equipo las ofrece, y permite actuar con un clic o revisar los procesos por separado. Este repositorio contiene documentación y descargas, no el código fuente.
+**Entiende qué está frenando tu PC antes de cambiarlo.** DulceOP muestra el uso de CPU, memoria y GPU, según los datos que Windows y el equipo puedan ofrecer. Está pensado para quienes juegan, transmiten o trabajan en Windows, incluidos equipos modestos.
 
-## Descargar
+[**Descargar DulceOP Alfa 34**](https://github.com/SebasGonzalez/DulceOP-Descargas/releases/tag/v1.0.0-alpha.34) · [Guía de instalación](docs/instalacion.md) · [Programa beta](docs/programa-beta.md)
 
-| Versión | Canal | Descarga |
-| --- | --- | --- |
-| **1.0.0 alfa 33** | Prelanzamiento para pruebas en Windows x64 | [Instalador, SHA-256 y notas](https://github.com/SebasGonzalez/DulceOP-Descargas/releases/tag/v1.0.0-alpha.33) |
-| 1.0.0 alfa 31 | Prelanzamiento anterior | [Instalador y notas](https://github.com/SebasGonzalez/DulceOP-Descargas/releases/tag/v1.0.0-alpha.31) |
+## Qué incluye
 
-El instalador incluye .NET Desktop 10, requiere permisos de administrador y **no tiene firma de editor**. La huella SHA-256 comprueba que el archivo coincide con el publicado, no identifica al editor. Si Windows lo bloquea, no desactives sus protecciones. Consulta la [guía de instalación y actualizaciones](docs/instalacion.md).
-
-## Qué puedes hacer
-
-- **Básico.** En **Resumen**, pulsa **Optimizar equipo**. DulceOP revisa las tareas de fondo sin que tengas que elegir procesos ni preparar una lista. Si es seguro, puede solicitar un cierre normal de una tarea; si no admite cierre y falta RAM, puede intentar reducir la memoria residente de una tarea sin cerrarla. Se abstiene si detecta un juego o una aplicación de transmisión reconocidos, o si no puede comprobar la seguridad de la acción.
-- **Avanzado.** En **Procesos**, puedes revisar tareas y elegir acciones manuales por separado. En **Configuración → Avanzado** están las alertas, aplicaciones protegidas y opciones de importación, exportación y restablecimiento. **Análisis** ofrece recomendaciones locales; no aplica cambios por sí solo.
-- **Programa beta.** El espacio por invitación incorpora una medición local de RAM de un minuto. El alta en DulceOP aún no está habilitada en la descarga pública. Puedes [solicitar una invitación](docs/programa-beta.md) y participar en las pruebas de la alfa sin estar inscrito.
-
-La RAM disponible es una lectura de todo Windows. La memoria que deja de ocupar un proceso no siempre equivale al espacio que queda disponible. No se han comprobado mejoras de FPS ni superioridad frente a PC Manager.
-
-## Optimización de un clic
-
-![Resumen de DulceOP alfa 33 al abrir, con el botón Optimizar equipo](docs/capturas/alfa33-resumen.png)
-
-Captura de la alfa 33 al abrir el panel, antes de que termine la primera lectura. No corresponde a un resultado de rendimiento.
-
-## Primer inicio y ayuda
-
-| Bienvenida | Primer análisis |
+| Sección | Qué puedes hacer |
 | --- | --- |
-| ![Pantalla de bienvenida de DulceOP](docs/capturas/01-bienvenida.png) | ![Paso de la guía para analizar el equipo](docs/capturas/02-primer-analisis.png) |
+| **Resumen** | Ver el estado del equipo, abrir el análisis y usar **Optimizar equipo** sin elegir procesos. DulceOP te dice qué pudo hacer o por qué no actuó. |
+| **Rendimiento** | Consultar métricas y temperaturas disponibles. Si un sensor no se puede leer, la app lo indica. |
+| **Juegos y directos** | Activar y desactivar **Modo Juego** desde la aplicación. DulceOP identifica SuperTuxKart sin activar el modo por su cuenta. |
+| **Configuración** | Ajustar preferencias y consultar el programa beta. Las herramientas menos frecuentes se agrupan en **Avanzado**. |
 
-Capturas de referencia de la **alfa 31**. La [guía de instalación](docs/instalacion.md) describe los pasos de la alfa 33.
+**Modo Juego** usa los planes de energía ya disponibles en Windows. Si falta **Alto rendimiento**, **Máximo rendimiento** solo se usa si lo autorizas en esa sesión. No promete un aumento de FPS.
 
-- [Solicitar acceso al programa beta](docs/programa-beta.md)
-- [Reportar un problema o resultado de prueba](https://github.com/SebasGonzalez/DulceOP-Descargas/issues/new?template=prueba-windows.yml)
-- [Ver el historial de versiones](https://github.com/SebasGonzalez/DulceOP-Descargas/releases)
+## Descargas
+
+| Versión | Canal | Enlace |
+| --- | --- | --- |
+| **1.0.0 Alfa 34** | Prelanzamiento · Windows x64 | [Instalador, SHA-256 y notas](https://github.com/SebasGonzalez/DulceOP-Descargas/releases/tag/v1.0.0-alpha.34) |
+| 1.0.0 Alfa 33 | Prelanzamiento anterior · Windows x64 | [Descarga y notas](https://github.com/SebasGonzalez/DulceOP-Descargas/releases/tag/v1.0.0-alpha.33) |
+
+El instalador incluye el entorno de escritorio de .NET 10 y solicita permisos de administrador. **No tiene firma de editor.** La huella SHA-256 permite comprobar que el archivo descargado coincide con el publicado; no autentica al editor. Si Windows lo bloquea, no desactives sus protecciones.
+
+## Así se ve
+
+![Resumen de DulceOP en la Alfa 33](docs/capturas/alfa33-resumen.png)
+
+*Captura de referencia de la Alfa 33. La Alfa 34 reorganiza el menú; la imagen no representa un resultado de rendimiento.*
+
+## Participar y dar feedback
+
+- [Solicita una invitación al programa beta](docs/programa-beta.md). No necesitas invitación para descargar la alfa.
+- [Reporta un problema o comparte una prueba](https://github.com/SebasGonzalez/DulceOP-Descargas/issues/new?template=prueba-windows.yml). No publiques claves, códigos ni rutas personales.
+- [Consulta todas las versiones](https://github.com/SebasGonzalez/DulceOP-Descargas/releases).
+
+Este repositorio público contiene documentación y descargas. **El código fuente no se distribuye aquí.**
