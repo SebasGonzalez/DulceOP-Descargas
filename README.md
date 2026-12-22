@@ -2,7 +2,13 @@
 
 **Entiende qué está frenando tu PC antes de cambiarlo.** DulceOP muestra el uso de CPU, memoria y GPU, según los datos que Windows y el equipo puedan ofrecer. Está pensado para quienes juegan, transmiten o trabajan en Windows, incluidos equipos modestos.
 
-[**Descargar DulceOP Alfa 34**](https://github.com/SebasGonzalez/DulceOP-Descargas/releases/tag/v1.0.0-alpha.34) · [Guía de instalación](docs/instalacion.md) · [Programa beta](docs/programa-beta.md)
+[**Descargar DulceOP Alfa 34**](https://github.com/SebasGonzalez/DulceOP-Descargas/releases/tag/v1.0.0-alpha.34) · [Ficha de Alfa 34](docs/alfa34.md) · [Guía de instalación](docs/instalacion.md) · [Programa beta](docs/programa-beta.md)
+
+## Estado del proyecto: experimental
+
+La versión disponible es **Alfa 34 para Windows x64**. Es una compilación experimental, no una versión estable. Las mejoras de preparación automática, diagnóstico de servicios y mediciones comparativas de la próxima alfa siguen en validación; todavía no forman parte de esta descarga. No hay evidencia de que DulceOP supere a Microsoft PC Manager ni de una mejora garantizada en FPS.
+
+**Pruebas abiertas:** puedes descargar la alfa sin invitación y enviar observaciones. El alta mediante código dentro de la aplicación todavía no está habilitada en esta descarga pública. Consulta la [guía del programa de testers](docs/programa-beta.md) antes de solicitar acceso.
 
 ## Qué incluye
 
@@ -19,7 +25,7 @@
 
 | Versión | Canal | Enlace |
 | --- | --- | --- |
-| **1.0.0 Alfa 34** | Prelanzamiento · Windows x64 | [Instalador, SHA-256 y notas](https://github.com/SebasGonzalez/DulceOP-Descargas/releases/tag/v1.0.0-alpha.34) |
+| **1.0.0 Alfa 34** | Prelanzamiento · Windows x64 | [Instalador, SHA-256 y notas de esta versión](https://github.com/SebasGonzalez/DulceOP-Descargas/releases/tag/v1.0.0-alpha.34) |
 | 1.0.0 Alfa 33 | Prelanzamiento anterior · Windows x64 | [Descarga y notas](https://github.com/SebasGonzalez/DulceOP-Descargas/releases/tag/v1.0.0-alpha.33) |
 
 El instalador incluye el entorno de escritorio de .NET 10 y solicita permisos de administrador. **No tiene firma de editor.** La huella SHA-256 permite comprobar que el archivo descargado coincide con el publicado; no autentica al editor. Si Windows lo bloquea, no desactives sus protecciones.
@@ -30,7 +36,7 @@ El instalador incluye el entorno de escritorio de .NET 10 y solicita permisos de
 
 *Captura de referencia de la Alfa 33. La Alfa 34 reorganiza el menú; la imagen no representa un resultado de rendimiento.*
 
-## Participar y dar feedback
+## Participar y enviar comentarios
 
 - [Solicita una invitación al programa beta](docs/programa-beta.md). No necesitas invitación para descargar la alfa.
 - [Reporta un problema o comparte una prueba](https://github.com/SebasGonzalez/DulceOP-Descargas/issues/new?template=prueba-windows.yml). No publiques claves, códigos ni rutas personales.

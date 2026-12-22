@@ -7,7 +7,7 @@ Buscamos personas que prueben DulceOP en equipos de escritorio y portátiles con
 - Envía un correo a [sebasgnz@gmail.com](mailto:sebasgnz@gmail.com?subject=Solicitud%20beta%20DulceOP) con el asunto **Solicitud beta DulceOP**. Si quieres, indícanos tu versión de Windows, cuánta RAM tienes y si usas el PC para jugar, transmitir o trabajar.
 - También puedes [solicitar acceso mediante un issue en GitHub](https://github.com/SebasGonzalez/DulceOP-Descargas/issues/new?template=solicitud-beta.yml). Esta solicitud es pública: no publiques tu correo, códigos de invitación ni información personal. Si necesitas compartir datos de contacto, usa el correo.
 
-**Estado actual:** puedes solicitar acceso y descargar la alfa pública sin invitación. El servicio de alta de DulceOP aún no se ha habilitado en la descarga pública. No hace falta ingresar un código ni esperar una respuesta para usar las funciones normales.
+**Estado actual (Alfa 34, Windows x64):** el piloto abierto está disponible mediante la [descarga oficial de la alfa](https://github.com/SebasGonzalez/DulceOP-Descargas/releases/tag/v1.0.0-alpha.34). Puedes solicitar una invitación, pero el servicio de alta desde la aplicación todavía no está habilitado en esta compilación pública. No introduzcas códigos ni configures servidores desconocidos. No hace falta una invitación para usar las funciones normales. El piloto con códigos se anunciará cuando su conexión y la versión instalada estén verificadas.
 
 ## Cuando se habilite el alta
 
@@ -18,6 +18,8 @@ Buscamos personas que prueben DulceOP en equipos de escritorio y portátiles con
 La solicitud de alta envía el código, la versión de DulceOP y los datos mínimos necesarios para procesarla. La medición beta de RAM se queda en el equipo: no manda automáticamente diagnósticos, historial ni resultados a un servidor.
 
 ## Qué nos interesa probar
+
+DulceOP está en fase experimental. La prueba no garantiza mejoras de rendimiento ni una optimización superior a otras herramientas. Registra también los casos en los que no hay mejora.
 
 - Instalación en distintas configuraciones de Windows, lectura de métricas y claridad de la interfaz.
 - Si **Optimizar equipo** muestra el motivo cuando no puede actuar y distingue la RAM del proceso de la RAM disponible en todo Windows.
